@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv init:*)",
+      "Bash(uv sync:*)",
+      "Bash(uv run:*)",
+      "Bash(nvidia-smi --query-compute-apps=pid,used_memory,name --format=csv,noheader)",
+      "Bash(nvidia-smi)",
+      "Bash(PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True uv run:*)",
+      "Bash(kill 516718 516738 516741)",
+      "Bash(kill 2762775:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}

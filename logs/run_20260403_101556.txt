@@ -1,0 +1,8 @@
+==========================================
+ Mamba-3 Selective Complex SSM 실험
+ RTX 6000 최적화 (epochs=500, patience=100)
+==========================================
+[OK] 데이터 확인: ../mamba_server_project/data/sdd_processed.npz
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+ModuleNotFoundError: No module named 'torch'
